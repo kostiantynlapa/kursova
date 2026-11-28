@@ -42,6 +42,9 @@ IMG_WIDTH_MM = {
     "fig_3_5_throughput.png": 128,
     "fig_4_1_spark_windows.png": 126,
     "fig_5_1_dashboard.png": 88,
+    "01_diagram.jpg": 120,
+    "02_serial_monitor.jpg": 165,
+    "03_mosquitto_sub.jpg": 168,
 }
 INDENT = Cm(1.25)
 BLACK = RGBColor(0, 0, 0)
