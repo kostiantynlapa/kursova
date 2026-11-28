@@ -35,13 +35,13 @@ CODE_SIZE = Pt(9)
 IMG_WIDTH_MM = {
     "fig_1_1_architecture.png": 165,
     "fig_2_1_flowchart.png": 92,
-    "fig_3_1_power_profiles.png": 118,
+    "fig_3_1_power_profiles.png": 110,
     "fig_3_2_stream_rate.png": 130,
     "fig_3_3_delays.png": 135,
     "fig_3_4_volumes.png": 150,
     "fig_3_5_throughput.png": 128,
     "fig_4_1_spark_windows.png": 126,
-    "fig_5_1_dashboard.png": 118,
+    "fig_5_1_dashboard.png": 88,
 }
 INDENT = Cm(1.25)
 BLACK = RGBColor(0, 0, 0)
@@ -350,7 +350,10 @@ def parse_table(lines):
     return rows
 
 
-def build():
+def build(out_path=None):
+    global OUT
+    if out_path:
+        OUT = out_path
     with open(MD, encoding="utf-8") as fh:
         text = fh.read()
     lines = text.split("\n")
@@ -358,7 +361,14 @@ def build():
 
     i = 0
     n = len(lines)
-    pending_caption = None
+    in_abbrev = False
+    pending_break = [False]
+
+    def apply_break(par):
+        if pending_break[0]:
+            par.paragraph_format.page_break_before = True
+            pending_break[0] = False
+        return par
     while i < n:
         line = lines[i]
         s = line.strip()
@@ -374,7 +384,7 @@ def build():
             continue
 
         if s == "<<PAGEBREAK>>":
-            page_break(doc)
+            pending_break[0] = True
             i += 1
             continue
 
@@ -439,7 +449,10 @@ def build():
 
         if s.startswith("#"):
             level = len(s) - len(s.lstrip("#"))
-            heading(doc, s.lstrip("#").strip(), level)
+            title_text = s.lstrip("#").strip()
+            if level == 1:
+                in_abbrev = title_text.startswith("ПЕРЕЛІК УМОВНИХ")
+            apply_break(heading(doc, title_text, level))
             i += 1
             continue
 
@@ -492,8 +505,13 @@ def build():
             p.paragraph_format.left_indent = Cm(1.25)
             p.paragraph_format.first_line_indent = Cm(-0.5)
             add_rich_text(p, par_text)
+        elif in_abbrev:
+            p = apply_break(body_par(doc, "", indent=False,
+                         align=WD_ALIGN_PARAGRAPH.LEFT, space_after=2))
+            p.paragraph_format.line_spacing = 1.0
+            add_rich_text(p, par_text)
         else:
-            body_par(doc, par_text)
+            apply_break(body_par(doc, par_text))
 
     doc.save(OUT)
     return OUT
@@ -501,4 +519,6 @@ def build():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if len(sys.argv) > 1:
+        OUT = os.path.abspath(sys.argv[1])
     print("записано", build())

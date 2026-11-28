@@ -7,11 +7,16 @@ $word.Visible = $false
 $word.DisplayAlerts = 0
 $doc = $word.Documents.Open((Resolve-Path $Path).Path)
 try {
+    $doc.Fields.Update() | Out-Null
     if ($doc.TablesOfContents.Count -gt 0) {
         $doc.TablesOfContents.Item(1).Update() | Out-Null
-        $doc.TablesOfContents.Item(1).Range.Font.Bold = 0
+        $r = $doc.TablesOfContents.Item(1).Range
+        $r.Font.Bold = 0
+        $r.ParagraphFormat.LineSpacingRule = 0
+        $r.ParagraphFormat.SpaceAfter = 0
+        $r.ParagraphFormat.SpaceBefore = 0
+        $r.Font.Size = 13
     }
-    $doc.Fields.Update() | Out-Null
     $doc.Repaginate()
 
     $intro = 0; $src = 0
