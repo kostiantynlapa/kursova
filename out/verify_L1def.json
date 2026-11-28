@@ -1,0 +1,44 @@
+{
+  "file": "../out/L1def.ndjson",
+  "lines": 42975,
+  "devices": 5,
+  "unique_keys": 42779,
+  "duplicate_keys": 196,
+  "seq_gaps_in_delivery_order": 1649,
+  "seq_missing_in_delivery_order": 1725,
+  "seq_truly_missing": 421,
+  "out_of_order": 13888,
+  "max_out_of_order_lag_ms": 69496,
+  "nulls": {
+    "pf": 399,
+    "rssi": 399
+  },
+  "stuck_values": 2126,
+  "energy_non_monotonic_in_delivery_order": 1309,
+  "states": {
+    "off": 19111,
+    "standby": 15771,
+    "active": 7841,
+    "peak": 252
+  },
+  "alerts": {
+    "V<200": 49,
+    "V>250": 56,
+    "I>16": 56,
+    "P>3680": 4
+  },
+  "voltage_range": [
+    178.46,
+    267.91
+  ],
+  "power_range": [
+    0.3,
+    5045.8
+  ],
+  "sample": [
+    "{\"schema_v\":1,\"home_id\":\"home00001\",\"device_id\":\"plug00003\",\"appliance_id\":\"washer\",\"ts\":1795564813187,\"seq\":1,\"voltage\":230.84,\"current\":0.005,\"power\":0.5,\"pf\":0.4,\"energy\":0.001,\"state\":0,\"alerts\":0,\"rssi\":-50}",
+    "{\"schema_v\":1,\"home_id\":\"home00001\",\"device_id\":\"plug00001\",\"appliance_id\":\"fridge\",\"ts\":1795564813270,\"seq\":1,\"voltage\":230.77,\"current\":0.01,\"power\":1.0,\"pf\":0.45,\"energy\":0.003,\"state\":1,\"alerts\":0,\"rssi\":-52}",
+    "{\"schema_v\":1,\"home_id\":\"home00001\",\"device_id\":\"plug00004\",\"appliance_id\":\"tv\",\"ts\":1795564817886,\"seq\":1,\"voltage\":230.55,\"current\":0.01,\"power\":1.0,\"pf\":0.45,\"energy\":0.003,\"state\":1,\"alerts\":0,\"rssi\":-71}",
+    "{\"schema_v\":1,\"home_id\":\"home00001\",\"device_id\":\"plug00005\",\"appliance_id\":\"pc\",\"ts\":1795564818700,\"seq\":1,\"voltage\":230.33,\"current\":0.02,\"power\":2.2,\"pf\":0.5,\"energy\":0.006,\"state\":1,\"alerts\":0,\"rssi\":-72}"
+  ]
+}

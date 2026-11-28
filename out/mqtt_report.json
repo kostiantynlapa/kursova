@@ -1,0 +1,17 @@
+{
+  "received": 60,
+  "bytes": 14414,
+  "devices": 5,
+  "topics": [
+    "iot/energy/home00001/plug00001",
+    "iot/energy/home00001/plug00002",
+    "iot/energy/home00001/plug00003",
+    "iot/energy/home00001/plug00004",
+    "iot/energy/home00001/plug00005"
+  ],
+  "topics_total": 5,
+  "window_s": 110.0,
+  "bytes_per_message": 240.2,
+  "qos": 1,
+  "broker": "localhost:1883"
+}

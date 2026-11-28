@@ -1,0 +1,53 @@
+{
+  "config": {
+    "devices": 50000,
+    "duration_s": 60.0,
+    "period_s": 10.0,
+    "hifi": false,
+    "seed": 8,
+    "sink": "serde",
+    "rate": "max",
+    "park": null,
+    "adaptive": false,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 300000,
+    "events_generated": 300000,
+    "events_emitted": 300000,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "serialize-only",
+    "events": 300000,
+    "bytes": 63553549,
+    "write_time_s": 1.878
+  },
+  "pacer": {
+    "mode": "max",
+    "speed": 1000.0,
+    "model_time_s": 60.0,
+    "wall_time_s": 3.501,
+    "achieved_speedup": 17.1,
+    "slept_s": 0.0,
+    "overruns": 0
+  },
+  "wall_time_s": 3.5,
+  "events_per_s": 85702.2,
+  "bytes_per_s": 18155592.8,
+  "bytes_per_event": 211.85
+}

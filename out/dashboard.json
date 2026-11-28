@@ -1,0 +1,13 @@
+{
+  "figure": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\img\\fig_5_1_dashboard.png",
+  "total_kwh": 4.233,
+  "alert_events": 105,
+  "mean_total_power_w": 175.9,
+  "by_appliance_kwh": {
+    "pc": 1.285,
+    "fridge": 1.185,
+    "washer": 0.788,
+    "kettle": 0.642,
+    "tv": 0.334
+  }
+}

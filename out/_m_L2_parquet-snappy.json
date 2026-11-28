@@ -1,0 +1,56 @@
+{
+  "config": {
+    "devices": 500,
+    "duration_s": 3600.0,
+    "period_s": 10.0,
+    "hifi": true,
+    "seed": 8,
+    "sink": "parquet:snappy",
+    "rate": "max",
+    "park": null,
+    "adaptive": false,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 180000,
+    "events_generated": 180000,
+    "events_emitted": 180000,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "parquet-snappy",
+    "events": 180000,
+    "bytes": 2272896,
+    "write_time_s": 1.356,
+    "file_size": 2272896,
+    "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L2_snappy.parquet",
+    "compression": "snappy"
+  },
+  "pacer": {
+    "mode": "max",
+    "speed": 1000.0,
+    "model_time_s": 3600.0,
+    "wall_time_s": 7.214,
+    "achieved_speedup": 499.0,
+    "slept_s": 0.0,
+    "overruns": 0
+  },
+  "wall_time_s": 7.214,
+  "events_per_s": 24951.1,
+  "bytes_per_s": 315062.1,
+  "bytes_per_event": 12.63
+}

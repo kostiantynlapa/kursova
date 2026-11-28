@@ -1,0 +1,21 @@
+{
+  "topic": "energy.raw",
+  "partitions": 8,
+  "messages": 30000,
+  "messages_per_partition": {
+    "0": 3360,
+    "1": 3840,
+    "2": 3840,
+    "3": 3720,
+    "4": 3780,
+    "5": 3900,
+    "6": 3600,
+    "7": 3960
+  },
+  "partition_min": 3360,
+  "partition_max": 3960,
+  "imbalance_pct": 15.15,
+  "devices": 500,
+  "devices_in_more_than_one_partition": 0,
+  "seq_order_violations_within_partition": 0
+}

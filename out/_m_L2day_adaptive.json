@@ -1,0 +1,55 @@
+{
+  "config": {
+    "devices": 500,
+    "duration_s": 86400.0,
+    "period_s": 10.0,
+    "hifi": false,
+    "seed": 8,
+    "sink": "ndjson",
+    "rate": "max",
+    "park": null,
+    "adaptive": true,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 4320000,
+    "events_generated": 1428477,
+    "events_emitted": 1428477,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "ndjson",
+    "events": 1428477,
+    "bytes": 309194040,
+    "write_time_s": 8.965,
+    "file_size": 309194040,
+    "path": "../out/L2day_adaptive.ndjson"
+  },
+  "pacer": {
+    "mode": "max",
+    "speed": 1000.0,
+    "model_time_s": 86400.0,
+    "wall_time_s": 16.211,
+    "achieved_speedup": 5329.8,
+    "slept_s": 0.0,
+    "overruns": 0
+  },
+  "wall_time_s": 16.211,
+  "events_per_s": 88119.5,
+  "bytes_per_s": 19073484.5,
+  "bytes_per_event": 216.45
+}

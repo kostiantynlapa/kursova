@@ -1,0 +1,205 @@
+{
+  "spark_version": "3.5.3",
+  "input_dir": "/data/stream_in",
+  "input_rows": 42975,
+  "stream_seconds": 16.8,
+  "windows_written": 7190,
+  "last_progress_batch": 1,
+  "num_input_rows_last_batch": 0,
+  "hourly": [
+    {
+      "hour": 0,
+      "avg_power_w": 12.061383928571347,
+      "events": 1792
+    },
+    {
+      "hour": 1,
+      "avg_power_w": 10.534943820224656,
+      "events": 1780
+    },
+    {
+      "hour": 2,
+      "avg_power_w": 13.756400223588534,
+      "events": 1789
+    },
+    {
+      "hour": 3,
+      "avg_power_w": 16.463555555555452,
+      "events": 1800
+    },
+    {
+      "hour": 4,
+      "avg_power_w": 16.37234636871499,
+      "events": 1790
+    },
+    {
+      "hour": 5,
+      "avg_power_w": 11.766144376049287,
+      "events": 1787
+    },
+    {
+      "hour": 6,
+      "avg_power_w": 11.66633165829164,
+      "events": 1791
+    },
+    {
+      "hour": 7,
+      "avg_power_w": 29.347624371157096,
+      "events": 1789
+    },
+    {
+      "hour": 8,
+      "avg_power_w": 21.126733780760706,
+      "events": 1788
+    },
+    {
+      "hour": 9,
+      "avg_power_w": 42.40920245398785,
+      "events": 1793
+    },
+    {
+      "hour": 10,
+      "avg_power_w": 77.69604236343267,
+      "events": 1794
+    },
+    {
+      "hour": 11,
+      "avg_power_w": 47.905480984339846,
+      "events": 1788
+    },
+    {
+      "hour": 12,
+      "avg_power_w": 54.77951138256419,
+      "events": 1801
+    },
+    {
+      "hour": 13,
+      "avg_power_w": 55.99738743746434,
+      "events": 1799
+    },
+    {
+      "hour": 14,
+      "avg_power_w": 61.124748040312156,
+      "events": 1786
+    },
+    {
+      "hour": 15,
+      "avg_power_w": 141.22557358701715,
+      "events": 1787
+    },
+    {
+      "hour": 16,
+      "avg_power_w": 74.59921962095756,
+      "events": 1794
+    },
+    {
+      "hour": 17,
+      "avg_power_w": 37.65599104143335,
+      "events": 1786
+    },
+    {
+      "hour": 18,
+      "avg_power_w": 31.32444071588388,
+      "events": 1788
+    },
+    {
+      "hour": 19,
+      "avg_power_w": 21.99164810690456,
+      "events": 1796
+    },
+    {
+      "hour": 20,
+      "avg_power_w": 13.326834733893874,
+      "events": 1785
+    },
+    {
+      "hour": 21,
+      "avg_power_w": 14.521862799776883,
+      "events": 1793
+    },
+    {
+      "hour": 22,
+      "avg_power_w": 15.673329621380955,
+      "events": 1796
+    },
+    {
+      "hour": 23,
+      "avg_power_w": 10.714918676388294,
+      "events": 1783
+    }
+  ],
+  "by_appliance": [
+    {
+      "appliance_id": "pc",
+      "avg_power_w": 53.96767030923264,
+      "energy_wh": 1289.5275000000534,
+      "events": 8602
+    },
+    {
+      "appliance_id": "fridge",
+      "avg_power_w": 49.33301535597956,
+      "energy_wh": 1177.962777777779,
+      "events": 8596
+    },
+    {
+      "appliance_id": "washer",
+      "avg_power_w": 32.43968549796494,
+      "energy_wh": 773.5963888889695,
+      "events": 8585
+    },
+    {
+      "appliance_id": "kettle",
+      "avg_power_w": 26.20654172971518,
+      "energy_wh": 625.389999999953,
+      "events": 8591
+    },
+    {
+      "appliance_id": "tv",
+      "avg_power_w": 13.936867806069067,
+      "energy_wh": 332.97500000000014,
+      "events": 8601
+    }
+  ],
+  "sample_windows": [
+    {
+      "window_start": "2026-11-25 00:00:00",
+      "window_end": "2026-11-25 00:01:00",
+      "device_id": "plug00002",
+      "avg_power_w": 0.46,
+      "max_power_w": 0.5,
+      "samples": 5
+    },
+    {
+      "window_start": "2026-11-25 00:00:00",
+      "window_end": "2026-11-25 00:01:00",
+      "device_id": "plug00005",
+      "avg_power_w": 2.26,
+      "max_power_w": 2.3,
+      "samples": 5
+    },
+    {
+      "window_start": "2026-11-25 00:00:00",
+      "window_end": "2026-11-25 00:01:00",
+      "device_id": "plug00003",
+      "avg_power_w": 0.5,
+      "max_power_w": 0.5,
+      "samples": 5
+    },
+    {
+      "window_start": "2026-11-25 00:00:00",
+      "window_end": "2026-11-25 00:01:00",
+      "device_id": "plug00001",
+      "avg_power_w": 1.0,
+      "max_power_w": 1.0,
+      "samples": 5
+    },
+    {
+      "window_start": "2026-11-25 00:00:00",
+      "window_end": "2026-11-25 00:01:00",
+      "device_id": "plug00004",
+      "avg_power_w": 1.0,
+      "max_power_w": 1.0,
+      "samples": 5
+    }
+  ]
+}

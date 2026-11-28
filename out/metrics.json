@@ -1,0 +1,1251 @@
+[
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "null",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 43200,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "null",
+      "events": 43200,
+      "bytes": 0,
+      "write_time_s": 0.0
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.138,
+      "achieved_speedup": 75926.2,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.138,
+    "events_per_s": 37964.5,
+    "bytes_per_s": null,
+    "bytes_per_event": null,
+    "level": "L1",
+    "subprocess_wall_s": 1.317
+  },
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "serde",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 43200,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "serialize-only",
+      "events": 43200,
+      "bytes": 9321080,
+      "write_time_s": 0.256
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.398,
+      "achieved_speedup": 61783.2,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.398,
+    "events_per_s": 30892.0,
+    "bytes_per_s": 6665440.5,
+    "bytes_per_event": 215.77,
+    "level": "L1",
+    "subprocess_wall_s": 1.582
+  },
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "ndjson",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 43200,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "ndjson",
+      "events": 43200,
+      "bytes": 9321080,
+      "write_time_s": 0.278,
+      "file_size": 9321080,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1.ndjson"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.448,
+      "achieved_speedup": 59655.4,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.448,
+    "events_per_s": 29828.5,
+    "bytes_per_s": 6435978.3,
+    "bytes_per_event": 215.77,
+    "level": "L1",
+    "subprocess_wall_s": 1.627
+  },
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "ndjson.gz",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 43200,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "ndjson.gz",
+      "events": 43200,
+      "bytes": 9321080,
+      "write_time_s": 0.446,
+      "file_size": 656259,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1.ndjson.gz"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.784,
+      "achieved_speedup": 48443.0,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.784,
+    "events_per_s": 24221.9,
+    "bytes_per_s": 5226247.9,
+    "bytes_per_event": 215.77,
+    "level": "L1",
+    "subprocess_wall_s": 1.966
+  },
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "parquet:snappy",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 43200,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-snappy",
+      "events": 43200,
+      "bytes": 817774,
+      "write_time_s": 0.577,
+      "file_size": 817774,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1_snappy.parquet",
+      "compression": "snappy"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.758,
+      "achieved_speedup": 49157.5,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.758,
+    "events_per_s": 24579.6,
+    "bytes_per_s": 465291.6,
+    "bytes_per_event": 18.93,
+    "level": "L1",
+    "subprocess_wall_s": 2.064
+  },
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "parquet:zstd",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 43200,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-zstd",
+      "events": 43200,
+      "bytes": 614588,
+      "write_time_s": 0.541,
+      "file_size": 614588,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1_zstd.parquet",
+      "compression": "zstd"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.724,
+      "achieved_speedup": 50119.5,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.724,
+    "events_per_s": 25060.5,
+    "bytes_per_s": 356524.8,
+    "bytes_per_event": 14.23,
+    "level": "L1",
+    "subprocess_wall_s": 2.019
+  },
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "parquet:none",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 43200,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-none",
+      "events": 43200,
+      "bytes": 1169905,
+      "write_time_s": 0.525,
+      "file_size": 1169905,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1_none.parquet",
+      "compression": "none"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.713,
+      "achieved_speedup": 50450.1,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.713,
+    "events_per_s": 25225.8,
+    "bytes_per_s": 683142.6,
+    "bytes_per_event": 27.08,
+    "level": "L1",
+    "subprocess_wall_s": 2.003
+  },
+  {
+    "config": {
+      "devices": 500,
+      "duration_s": 3600.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "null",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 180000,
+      "events_generated": 180000,
+      "events_emitted": 180000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "null",
+      "events": 180000,
+      "bytes": 0,
+      "write_time_s": 0.0
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 3600.0,
+      "wall_time_s": 5.926,
+      "achieved_speedup": 607.5,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 5.926,
+    "events_per_s": 30373.9,
+    "bytes_per_s": null,
+    "bytes_per_event": null,
+    "level": "L2",
+    "subprocess_wall_s": 6.136
+  },
+  {
+    "config": {
+      "devices": 500,
+      "duration_s": 3600.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "serde",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 180000,
+      "events_generated": 180000,
+      "events_emitted": 180000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "serialize-only",
+      "events": 180000,
+      "bytes": 38420339,
+      "write_time_s": 1.105
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 3600.0,
+      "wall_time_s": 6.923,
+      "achieved_speedup": 520.0,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 6.923,
+    "events_per_s": 25998.5,
+    "bytes_per_s": 5549293.9,
+    "bytes_per_event": 213.45,
+    "level": "L2",
+    "subprocess_wall_s": 7.14
+  },
+  {
+    "config": {
+      "devices": 500,
+      "duration_s": 3600.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "ndjson",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 180000,
+      "events_generated": 180000,
+      "events_emitted": 180000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "ndjson",
+      "events": 180000,
+      "bytes": 38420339,
+      "write_time_s": 1.177,
+      "file_size": 38420339,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L2.ndjson"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 3600.0,
+      "wall_time_s": 7.155,
+      "achieved_speedup": 503.1,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 7.155,
+    "events_per_s": 25157.0,
+    "bytes_per_s": 5369669.5,
+    "bytes_per_event": 213.45,
+    "level": "L2",
+    "subprocess_wall_s": 7.376
+  },
+  {
+    "config": {
+      "devices": 500,
+      "duration_s": 3600.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "ndjson.gz",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 180000,
+      "events_generated": 180000,
+      "events_emitted": 180000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "ndjson.gz",
+      "events": 180000,
+      "bytes": 38420339,
+      "write_time_s": 1.616,
+      "file_size": 2866057,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L2.ndjson.gz"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 3600.0,
+      "wall_time_s": 7.59,
+      "achieved_speedup": 474.3,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 7.59,
+    "events_per_s": 23714.1,
+    "bytes_per_s": 5061690.2,
+    "bytes_per_event": 213.45,
+    "level": "L2",
+    "subprocess_wall_s": 7.802
+  },
+  {
+    "config": {
+      "devices": 500,
+      "duration_s": 3600.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "parquet:snappy",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 180000,
+      "events_generated": 180000,
+      "events_emitted": 180000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-snappy",
+      "events": 180000,
+      "bytes": 2272896,
+      "write_time_s": 1.356,
+      "file_size": 2272896,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L2_snappy.parquet",
+      "compression": "snappy"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 3600.0,
+      "wall_time_s": 7.214,
+      "achieved_speedup": 499.0,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 7.214,
+    "events_per_s": 24951.1,
+    "bytes_per_s": 315062.1,
+    "bytes_per_event": 12.63,
+    "level": "L2",
+    "subprocess_wall_s": 7.55
+  },
+  {
+    "config": {
+      "devices": 500,
+      "duration_s": 3600.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "parquet:zstd",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 180000,
+      "events_generated": 180000,
+      "events_emitted": 180000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-zstd",
+      "events": 180000,
+      "bytes": 1719620,
+      "write_time_s": 1.344,
+      "file_size": 1719620,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L2_zstd.parquet",
+      "compression": "zstd"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 3600.0,
+      "wall_time_s": 7.261,
+      "achieved_speedup": 495.8,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 7.261,
+    "events_per_s": 24791.4,
+    "bytes_per_s": 236843.1,
+    "bytes_per_event": 9.55,
+    "level": "L2",
+    "subprocess_wall_s": 7.594
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 60.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "null",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 300000,
+      "events_generated": 300000,
+      "events_emitted": 300000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "null",
+      "events": 300000,
+      "bytes": 0,
+      "write_time_s": 0.0
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 60.0,
+      "wall_time_s": 1.88,
+      "achieved_speedup": 31.9,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.88,
+    "events_per_s": 159612.2,
+    "bytes_per_s": null,
+    "bytes_per_event": null,
+    "level": "L3",
+    "subprocess_wall_s": 5.526
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 60.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "serde",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 300000,
+      "events_generated": 300000,
+      "events_emitted": 300000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "serialize-only",
+      "events": 300000,
+      "bytes": 63553549,
+      "write_time_s": 1.878
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 60.0,
+      "wall_time_s": 3.501,
+      "achieved_speedup": 17.1,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 3.5,
+    "events_per_s": 85702.2,
+    "bytes_per_s": 18155592.8,
+    "bytes_per_event": 211.85,
+    "level": "L3",
+    "subprocess_wall_s": 7.174
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 60.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "ndjson",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 300000,
+      "events_generated": 300000,
+      "events_emitted": 300000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "ndjson",
+      "events": 300000,
+      "bytes": 63553549,
+      "write_time_s": 2.066,
+      "file_size": 63553549,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L3.ndjson"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 60.0,
+      "wall_time_s": 3.702,
+      "achieved_speedup": 16.2,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 3.702,
+    "events_per_s": 81032.9,
+    "bytes_per_s": 17166434.3,
+    "bytes_per_event": 211.85,
+    "level": "L3",
+    "subprocess_wall_s": 7.525
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 60.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "parquet:snappy",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 300000,
+      "events_generated": 300000,
+      "events_emitted": 300000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-snappy",
+      "events": 300000,
+      "bytes": 3900170,
+      "write_time_s": 2.663,
+      "file_size": 3900170,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L3_snappy.parquet",
+      "compression": "snappy"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 60.0,
+      "wall_time_s": 4.307,
+      "achieved_speedup": 13.9,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 4.307,
+    "events_per_s": 69654.1,
+    "bytes_per_s": 905542.5,
+    "bytes_per_event": 13.0,
+    "level": "L3",
+    "subprocess_wall_s": 8.103
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 60.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "parquet:zstd",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 300000,
+      "events_generated": 300000,
+      "events_emitted": 300000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-zstd",
+      "events": 300000,
+      "bytes": 3139017,
+      "write_time_s": 2.659,
+      "file_size": 3139017,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L3_zstd.parquet",
+      "compression": "zstd"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 60.0,
+      "wall_time_s": 4.402,
+      "achieved_speedup": 13.6,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 4.402,
+    "events_per_s": 68153.4,
+    "bytes_per_s": 713115.6,
+    "bytes_per_event": 10.46,
+    "level": "L3",
+    "subprocess_wall_s": 8.279
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 600.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "null",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 3000000,
+      "events_generated": 3000000,
+      "events_emitted": 3000000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "null",
+      "events": 3000000,
+      "bytes": 0,
+      "write_time_s": 0.0
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 600.0,
+      "wall_time_s": 18.407,
+      "achieved_speedup": 32.6,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 18.407,
+    "events_per_s": 162978.8,
+    "bytes_per_s": null,
+    "bytes_per_event": null,
+    "level": "L4",
+    "subprocess_wall_s": 22.578
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 600.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "ndjson",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 3000000,
+      "events_generated": 3000000,
+      "events_emitted": 3000000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "ndjson",
+      "events": 3000000,
+      "bytes": 637886228,
+      "write_time_s": 21.072,
+      "file_size": 637886228,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L4.ndjson"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 600.0,
+      "wall_time_s": 39.911,
+      "achieved_speedup": 15.0,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 39.911,
+    "events_per_s": 75167.0,
+    "bytes_per_s": 15982654.3,
+    "bytes_per_event": 212.63,
+    "level": "L4",
+    "subprocess_wall_s": 43.712
+  },
+  {
+    "config": {
+      "devices": 50000,
+      "duration_s": 600.0,
+      "period_s": 10.0,
+      "hifi": false,
+      "seed": 8,
+      "sink": "parquet:zstd",
+      "rate": "max",
+      "park": null,
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.0,
+        "dup": 0.0,
+        "late": 0.0,
+        "null": 0.0,
+        "anomaly": 0.0
+      }
+    },
+    "stats": {
+      "intervals_measured": 3000000,
+      "events_generated": 3000000,
+      "events_emitted": 3000000,
+      "events_lost": 0,
+      "events_duplicated": 0,
+      "events_late": 0,
+      "fields_nulled": 0,
+      "anomaly_sag": 0,
+      "anomaly_inrush": 0,
+      "anomaly_stuck": 0,
+      "anomaly_out_of_range": 0
+    },
+    "sink": {
+      "sink": "parquet-zstd",
+      "events": 3000000,
+      "bytes": 32248589,
+      "write_time_s": 20.696,
+      "file_size": 32248589,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L4_zstd.parquet",
+      "compression": "zstd"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 600.0,
+      "wall_time_s": 39.452,
+      "achieved_speedup": 15.2,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 39.452,
+    "events_per_s": 76041.3,
+    "bytes_per_s": 817408.4,
+    "bytes_per_event": 10.75,
+    "level": "L4",
+    "subprocess_wall_s": 43.31
+  },
+  {
+    "config": {
+      "devices": 5,
+      "duration_s": 86400.0,
+      "period_s": 10.0,
+      "hifi": true,
+      "seed": 8,
+      "sink": "ndjson",
+      "rate": "max",
+      "park": "fridge,kettle,washer,tv,pc",
+      "adaptive": false,
+      "idle_every": 6,
+      "defects": {
+        "loss": 0.01,
+        "dup": 0.005,
+        "late": 0.03,
+        "null": 0.01,
+        "anomaly": 0.005
+      }
+    },
+    "stats": {
+      "intervals_measured": 43200,
+      "events_generated": 43200,
+      "events_emitted": 42975,
+      "events_lost": 421,
+      "events_duplicated": 196,
+      "events_late": 1315,
+      "fields_nulled": 396,
+      "anomaly_sag": 49,
+      "anomaly_inrush": 43,
+      "anomaly_stuck": 50,
+      "anomaly_out_of_range": 57
+    },
+    "sink": {
+      "sink": "ndjson",
+      "events": 42975,
+      "bytes": 9284823,
+      "write_time_s": 0.286,
+      "file_size": 9284823,
+      "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1def.ndjson"
+    },
+    "pacer": {
+      "mode": "max",
+      "speed": 1000.0,
+      "model_time_s": 86400.0,
+      "wall_time_s": 1.611,
+      "achieved_speedup": 53628.2,
+      "slept_s": 0.0,
+      "overruns": 0
+    },
+    "wall_time_s": 1.611,
+    "events_per_s": 26675.1,
+    "bytes_per_s": 5763207.2,
+    "bytes_per_event": 216.05,
+    "delays_out": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1def_delays.csv",
+    "level": "L1def",
+    "subprocess_wall_s": 1.86
+  }
+]

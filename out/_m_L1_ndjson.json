@@ -1,0 +1,55 @@
+{
+  "config": {
+    "devices": 5,
+    "duration_s": 86400.0,
+    "period_s": 10.0,
+    "hifi": true,
+    "seed": 8,
+    "sink": "ndjson",
+    "rate": "max",
+    "park": "fridge,kettle,washer,tv,pc",
+    "adaptive": false,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 43200,
+    "events_generated": 43200,
+    "events_emitted": 43200,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "ndjson",
+    "events": 43200,
+    "bytes": 9321080,
+    "write_time_s": 0.278,
+    "file_size": 9321080,
+    "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1.ndjson"
+  },
+  "pacer": {
+    "mode": "max",
+    "speed": 1000.0,
+    "model_time_s": 86400.0,
+    "wall_time_s": 1.448,
+    "achieved_speedup": 59655.4,
+    "slept_s": 0.0,
+    "overruns": 0
+  },
+  "wall_time_s": 1.448,
+  "events_per_s": 29828.5,
+  "bytes_per_s": 6435978.3,
+  "bytes_per_event": 215.77
+}

@@ -1,0 +1,53 @@
+{
+  "config": {
+    "devices": 500,
+    "duration_s": 600.0,
+    "period_s": 10.0,
+    "hifi": false,
+    "seed": 8,
+    "sink": "kafka",
+    "rate": "max",
+    "park": null,
+    "adaptive": false,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 30000,
+    "events_generated": 30000,
+    "events_emitted": 30000,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "kafka",
+    "events": 30000,
+    "bytes": 6342706,
+    "write_time_s": 2.755
+  },
+  "pacer": {
+    "mode": "max",
+    "speed": 1000.0,
+    "model_time_s": 600.0,
+    "wall_time_s": 3.108,
+    "achieved_speedup": 193.1,
+    "slept_s": 0.0,
+    "overruns": 0
+  },
+  "wall_time_s": 3.108,
+  "events_per_s": 9652.7,
+  "bytes_per_s": 2040818.3,
+  "bytes_per_event": 211.42
+}

@@ -1,0 +1,56 @@
+{
+  "config": {
+    "devices": 50000,
+    "duration_s": 600.0,
+    "period_s": 10.0,
+    "hifi": false,
+    "seed": 8,
+    "sink": "parquet:zstd",
+    "rate": "max",
+    "park": null,
+    "adaptive": false,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 3000000,
+    "events_generated": 3000000,
+    "events_emitted": 3000000,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "parquet-zstd",
+    "events": 3000000,
+    "bytes": 32248589,
+    "write_time_s": 20.696,
+    "file_size": 32248589,
+    "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L4_zstd.parquet",
+    "compression": "zstd"
+  },
+  "pacer": {
+    "mode": "max",
+    "speed": 1000.0,
+    "model_time_s": 600.0,
+    "wall_time_s": 39.452,
+    "achieved_speedup": 15.2,
+    "slept_s": 0.0,
+    "overruns": 0
+  },
+  "wall_time_s": 39.452,
+  "events_per_s": 76041.3,
+  "bytes_per_s": 817408.4,
+  "bytes_per_event": 10.75
+}

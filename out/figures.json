@@ -1,0 +1,32 @@
+{
+  "fig_3_1": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\img\\fig_3_1_power_profiles.png",
+  "fig_3_2": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\img\\fig_3_2_stream_rate.png",
+  "rate_stats": {
+    "peak_eps": 22.166666666666668,
+    "min_eps": 9.85,
+    "mean_eps": 16.53329861111111,
+    "peak_hour": 17.266666666666666,
+    "fixed_eps": 50.0
+  },
+  "fig_3_3": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\img\\fig_3_3_delays.png",
+  "delay_stats": {
+    "median_ms": 86.7,
+    "p95_ms": 472.40999999999985,
+    "p99_ms": 52656.07200000001,
+    "max_ms": 67440.4,
+    "mean_ms": 1495.3432057785362,
+    "n": 42779
+  },
+  "fig_3_4": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\img\\fig_3_4_volumes.png",
+  "fig_3_5": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\img\\fig_3_5_throughput.png",
+  "fig_4_1": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\img\\fig_4_1_spark_windows.png",
+  "spark_stats": {
+    "windows": 7190,
+    "samples_total": 42714,
+    "samples_mean": 5.94,
+    "hour_peak": 15,
+    "hour_peak_w": 141.2,
+    "hour_min": 1,
+    "hour_min_w": 10.5
+  }
+}

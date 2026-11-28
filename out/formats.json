@@ -1,0 +1,130 @@
+{
+  "source": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L1.ndjson",
+  "single": {
+    "json_compact": 214,
+    "json_pretty": 271,
+    "cbor_string_keys": 187,
+    "cbor_num_keys": 104,
+    "record": {
+      "schema_v": 1,
+      "home_id": "home00001",
+      "device_id": "plug00003",
+      "appliance_id": "washer",
+      "ts": 1795608014346,
+      "seq": 4321,
+      "voltage": 229.6,
+      "current": 0.005,
+      "power": 0.4,
+      "pf": 0.4,
+      "energy": 5.394,
+      "state": 0,
+      "alerts": 0,
+      "rssi": -55
+    }
+  },
+  "dataset_L1": {
+    "events": 43200,
+    "ndjson": 9321080,
+    "ndjson_gzip": 655780,
+    "ndjson_gzip_s": 0.115,
+    "ndjson_zstd": 709739,
+    "ndjson_zstd_s": 0.018,
+    "cbor_seq": 8007890,
+    "cbor_seq_num_keys": 4422290,
+    "parquet_none": 1169905,
+    "parquet_none_s": 0.036,
+    "parquet_snappy": 817774,
+    "parquet_snappy_s": 0.033,
+    "parquet_gzip": 561470,
+    "parquet_gzip_s": 0.332,
+    "parquet_zstd": 614588,
+    "parquet_zstd_s": 0.036
+  },
+  "parquet_row_group_4096": {
+    "file_size": 577731,
+    "row_groups": 11
+  },
+  "projection": {
+    "file_size": 577731,
+    "data_bytes_total": 561645,
+    "per_column_bytes": {
+      "schema_v": 913,
+      "home_id": 1122,
+      "device_id": 5293,
+      "appliance_id": 5381,
+      "ts": 158667,
+      "seq": 52957,
+      "voltage": 33765,
+      "current": 20563,
+      "power": 32575,
+      "pf": 6758,
+      "energy": 209920,
+      "state": 4876,
+      "alerts": 913,
+      "rssi": 27942
+    },
+    "projection": [
+      "device_id",
+      "ts",
+      "power"
+    ],
+    "projection_bytes": 196535,
+    "projection_share_pct": 34.99,
+    "read_full_s": 0.106,
+    "read_projection_s": 0.004
+  },
+  "predicate_ts_hour": {
+    "row_groups_total": 11,
+    "row_groups_to_read": 1,
+    "rows_total": 43200,
+    "rows_in_groups_to_read": 4096,
+    "bytes_total": 561645,
+    "bytes_to_read": 54049,
+    "bytes_share_pct": 9.62,
+    "rows_matching": 1800,
+    "filtered_read_s": 0.01,
+    "filter": "ts in [1795633213187, 1795636813187]"
+  },
+  "predicate_power": {
+    "row_groups_total": 11,
+    "row_groups_to_read": 5,
+    "rows_total": 43200,
+    "rows_in_groups_to_read": 20480,
+    "bytes_total": 561645,
+    "bytes_to_read": 280411,
+    "bytes_share_pct": 49.93,
+    "rows_matching": 199,
+    "filtered_read_s": 0.008,
+    "filter": "power in [1500.0, None]"
+  },
+  "partitioned": {
+    "root": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\part_L1",
+    "partitions": 25,
+    "total_bytes": 665159,
+    "one_hour_dir": "date=2026-11-25/hour=19",
+    "one_hour_bytes": 27234,
+    "one_hour_share_pct": 4.09,
+    "rows_full": 43200,
+    "rows_one_hour": 1800,
+    "read_full_s": 0.011,
+    "read_one_hour_s": 0.002
+  },
+  "dataset_L3": {
+    "events": 300000,
+    "ndjson": 63553549,
+    "ndjson_gzip": 5039765,
+    "ndjson_gzip_s": 0.659,
+    "ndjson_zstd": 4893095,
+    "ndjson_zstd_s": 0.092,
+    "cbor_seq": 55137678,
+    "cbor_seq_num_keys": 30237678,
+    "parquet_none": 5757909,
+    "parquet_none_s": 0.175,
+    "parquet_snappy": 3900170,
+    "parquet_snappy_s": 0.177,
+    "parquet_gzip": 3062578,
+    "parquet_gzip_s": 1.24,
+    "parquet_zstd": 3139017,
+    "parquet_zstd_s": 0.187
+  }
+}

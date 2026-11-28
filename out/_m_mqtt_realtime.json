@@ -1,0 +1,55 @@
+{
+  "config": {
+    "devices": 5,
+    "duration_s": 120.0,
+    "period_s": 10.0,
+    "hifi": true,
+    "seed": 8,
+    "sink": "mqtt",
+    "rate": "realtime",
+    "park": "fridge,kettle,washer,tv,pc",
+    "adaptive": false,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 60,
+    "events_generated": 60,
+    "events_emitted": 60,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "mqtt",
+    "events": 60,
+    "bytes": 14654,
+    "write_time_s": 0.008,
+    "failed": 0,
+    "qos": 1
+  },
+  "pacer": {
+    "mode": "realtime",
+    "speed": 1.0,
+    "model_time_s": 120.0,
+    "wall_time_s": 120.003,
+    "achieved_speedup": 1.0,
+    "slept_s": 119.976,
+    "overruns": 0
+  },
+  "wall_time_s": 120.003,
+  "events_per_s": 0.5,
+  "bytes_per_s": 122.1,
+  "bytes_per_event": 244.23
+}

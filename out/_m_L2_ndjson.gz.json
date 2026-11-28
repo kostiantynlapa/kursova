@@ -1,0 +1,55 @@
+{
+  "config": {
+    "devices": 500,
+    "duration_s": 3600.0,
+    "period_s": 10.0,
+    "hifi": true,
+    "seed": 8,
+    "sink": "ndjson.gz",
+    "rate": "max",
+    "park": null,
+    "adaptive": false,
+    "idle_every": 6,
+    "defects": {
+      "loss": 0.0,
+      "dup": 0.0,
+      "late": 0.0,
+      "null": 0.0,
+      "anomaly": 0.0
+    }
+  },
+  "stats": {
+    "intervals_measured": 180000,
+    "events_generated": 180000,
+    "events_emitted": 180000,
+    "events_lost": 0,
+    "events_duplicated": 0,
+    "events_late": 0,
+    "fields_nulled": 0,
+    "anomaly_sag": 0,
+    "anomaly_inrush": 0,
+    "anomaly_stuck": 0,
+    "anomaly_out_of_range": 0
+  },
+  "sink": {
+    "sink": "ndjson.gz",
+    "events": 180000,
+    "bytes": 38420339,
+    "write_time_s": 1.616,
+    "file_size": 2866057,
+    "path": "C:\\d\\kpi\\maga\\1\\IR\\kursova\\out\\L2.ndjson.gz"
+  },
+  "pacer": {
+    "mode": "max",
+    "speed": 1000.0,
+    "model_time_s": 3600.0,
+    "wall_time_s": 7.59,
+    "achieved_speedup": 474.3,
+    "slept_s": 0.0,
+    "overruns": 0
+  },
+  "wall_time_s": 7.59,
+  "events_per_s": 23714.1,
+  "bytes_per_s": 5061690.2,
+  "bytes_per_event": 213.45
+}
