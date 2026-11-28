@@ -64,9 +64,3 @@
 24. Cormode G., Muthukrishnan S. An improved data stream summary: the count-min
     sketch and its applications. Journal of Algorithms. 2005. Vol. 55, no. 1.
     P. 58–75. DOI: 10.1016/j.jalgor.2003.12.001.
-25. Лапа К. Звіт про виконання практичної роботи № 2. Управління даними IoT.
-    Рівень моделі IoT. Рівень приладів. Київ : КПІ ім. Ігоря Сікорського, 2026.
-    URL: https://github.com/kostiantynlapa/IR-2/blob/main/lr2/ZVIT-LR2.md
-26. Лапа К. Звіт про виконання практичної роботи № 3. Протоколи та транспортні
-    рівні IoT. Київ : КПІ ім. Ігоря Сікорського, 2026. URL:
-    https://github.com/kostiantynlapa/IR-2/blob/main/lr3/ZVIT-LR3.md
