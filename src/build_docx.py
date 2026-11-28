@@ -156,7 +156,7 @@ def code_block(doc, lines):
         set_run(r, name=MONO, size=CODE_SIZE)
 
 
-def column_widths(rows, total_mm=170.0, min_mm=11.0):
+def column_widths(rows, total_mm=170.0, min_mm=12.0):
     """Ширини стовпців, пропорційні довжині найдовшого слова і вмісту."""
     ncols = len(rows[0])
     weights = []
@@ -169,7 +169,7 @@ def column_widths(rows, total_mm=170.0, min_mm=11.0):
             for w in cell.split():
                 longest_word = max(longest_word, len(w))
         avg = avg / max(len(rows), 1)
-        weights.append(max(avg * 0.75, longest_word * 0.9, 6.0))
+        weights.append(max(avg * 0.7, longest_word * 1.15, 7.0))
     scale = total_mm / sum(weights)
     widths = [max(w * scale, min_mm) for w in weights]
     over = sum(widths) - total_mm
